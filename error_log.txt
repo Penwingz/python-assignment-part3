@@ -1,0 +1,6 @@
+[2026-04-02 20:10:41] ERROR in trigger_connection_error: ConnectionError — HTTPSConnectionPool(host='this-host-does-not-exist-xyz.com', port=443): Max retr
+[2026-04-02 20:10:42] ERROR in trigger_http_error: HTTPError — 404 Not Found for product ID 999
+[2026-04-02 20:27:35] ERROR in trigger_connection_error: ConnectionError — HTTPSConnectionPool(host='this-host-does-not-exist-xyz.com', port=443): Max retr
+[2026-04-02 20:27:36] ERROR in trigger_http_error: HTTPError — 404 Not Found for product ID 999
+[2026-04-03 00:00:55] ERROR in trigger_connection_error: ConnectionError — HTTPSConnectionPool(host='this-host-does-not-exist-xyz.com', port=443): Max retr
+[2026-04-03 00:00:55] ERROR in trigger_http_error: HTTPError — 404 Not Found for product ID 999
